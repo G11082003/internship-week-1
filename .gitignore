@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+firebase*.json
+*serviceAccount*.json
+db.sqlite3
+__pycache__/
+*.pyc
+venv/
+.venv/
+node_modules/
